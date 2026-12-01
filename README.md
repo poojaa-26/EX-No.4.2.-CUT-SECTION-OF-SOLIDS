@@ -11,37 +11,88 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+STEP 1: 
+● Open CREATE , select Construction line 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+<img width="342" height="202" alt="image" src="https://github.com/user-attachments/assets/fd2cf328-37a6-440e-919e-524dbfa23504" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+● Draw the central reference line from origin (0,0) vertically upward
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="307" height="582" alt="image" src="https://github.com/user-attachments/assets/2ab9af05-5eba-4746-9fd6-eb849e30c879" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+Step 2: 
+● Draw a horizontal line extending outward from the bottom of the central reference line to a distance of 1.366 m.
 
-7.Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+<img width="486" height="532" alt="image" src="https://github.com/user-attachments/assets/884aea74-ffcd-4536-a212-bc1fe6ebfa47" />
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+● At the outer end of this line, draw a vertical line upwards with a length of 0.148 m to define the base thickness. 
 
-## INPUT:
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+<img width="667" height="241" alt="image" src="https://github.com/user-attachments/assets/0f8c80f0-ddfa-4773-bc35-8761c0ff8a60" />
+
+● Draw an angled line tapering back toward the center stem, ending at a horizontal offset of 0.123 m from the centerline.
+
+<img width="602" height="625" alt="image" src="https://github.com/user-attachments/assets/fa522f3a-0828-4f7d-af23-9754ef3c5416" />
+
+Step 3: 
+● From the inner point of the base taper, draw a vertical line extending straight upwards by 1.501 m. 
+● Keep this line parallel to the central construction axis at a constant radial offset of 0.123 m. 
+
+
+Step 4: 
+
+● Open CREATE, select circle(centre diameter circle).
+
+
+<img width="703" height="315" alt="image" src="https://github.com/user-attachments/assets/110c866e-8aac-4fed-92f3-7d2ad0b9663b" />
+
+● Draw a outer circle of radius 2.261 m , (1.501+1.986=3.487) m vertically and 
+0.721m horizontally from origin(0,0). 
+● Draw inner circle of radius 2.113m from the same centre point of outer circle. 
+
+
+Step 5: 
+
+● Open MODIFY, select Trim. 
+● Trim the required sketch with proper dimension, select “Finish sketch”.
+
+
+<img width="747" height="618" alt="image" src="https://github.com/user-attachments/assets/27d1c0de-b1e7-4631-b161-defe71d4bbe4" />
+
+Step 4: 
+● Open CREATE , select REVOLVE . 
+
+
+<img width="252" height="395" alt="image" src="https://github.com/user-attachments/assets/4ba18299-c618-496c-b88b-d84e762e9c90" />
+
+● In the dialogue box:
+Profile: Click on the closed half-profile created Axis: Select the central vertical construction line. Type: Set to Angle with a value of 360 .◦ 
+Operation: Select New Body. 
+
+
+<img width="381" height="397" alt="image" src="https://github.com/user-attachments/assets/958acbba-e9a8-4196-ba1d-3e8a5b485a86" />
+
+● Use Fillet at the extreme end of the stem.
+
+
+<img width="696" height="526" alt="image" src="https://github.com/user-attachments/assets/b0d3d431-94aa-4ac8-a5b4-96b5f6b66d7c" />
+
+STEP 5: 
+
+● Open INSPECT, SELECT Section An
 
 ## OUTPUT:
+
+
+<img width="550" height="593" alt="image" src="https://github.com/user-attachments/assets/81a5e274-d807-4e98-a1ab-c15eee04da3d" />
+
+
+<img width="550" height="593" alt="image" src="https://github.com/user-attachments/assets/c50f38d2-6e89-4a6e-93ab-21baa5127e26" />
+
 
 
 ## RESULT:
