@@ -91,7 +91,8 @@ STEP 5:
 <img width="550" height="593" alt="image" src="https://github.com/user-attachments/assets/81a5e274-d807-4e98-a1ab-c15eee04da3d" />
 
 
-<img width="550" height="593" alt="image" src="https://github.com/user-attachments/assets/c50f38d2-6e89-4a6e-93ab-21baa5127e26" />
+<img width="1015" height="707" alt="image" src="https://github.com/user-attachments/assets/e138128b-e581-4050-b1ad-f5aafe25f330" />
+
 
 
 
